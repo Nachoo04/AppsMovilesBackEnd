@@ -35,7 +35,7 @@ for (const it of items) {
       price: it.price,
     },
     create: {
-      id: it.id, // si no ponés id, Prisma genera cuid()
+      id: it.id, 
       title: it.title,
       image: imageUrl,
       price: it.price,
